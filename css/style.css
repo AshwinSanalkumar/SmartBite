@@ -1,0 +1,624 @@
+/* 
+    Smart Bite
+*/
+
+/* CSS for All */
+*{
+    margin: 0 0;
+    padding: 0 0;
+  font-weight: 400%;
+  font-style: normal;
+}
+
+.error{
+    color: red;
+  }
+.sucess{
+    color: greenyellow;
+    background-color: #101720;
+  }
+a{
+    text-decoration: none;
+}
+.color{
+    background-color: #101720;
+}
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 1%;
+    border: red;
+}
+.col2 h2{
+    color: #101720;
+}
+.img-responsive{
+    width: 100%;
+}
+.img-curve{
+    border-radius: 15px;
+
+}
+
+.text-right{
+    text-align: right;
+}
+.text-center{
+    text-align: center;
+    
+}
+.text-left{
+    text-align: left;
+}
+.text-white{
+    color: white;
+    
+}
+
+
+
+.text-bg{
+    color: #101720;
+}
+
+.clearfix{
+    clear: both;
+    float: none;
+}
+
+.btn{
+    padding: 1%;
+    border: none;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+.btn-primary{
+    background-color: grey;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.btn-primary:hover{
+    color: white;
+    background-color: #101720;
+}
+h2{
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 2%;
+}
+h3{
+    text-align: center;
+    font-size: 1.5rem;
+}
+h5{
+
+    font-size: 1rem;
+    margin-left: -10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.float-container{
+    position: relative;
+    
+}
+.float-text{
+    position: absolute;
+    bottom: 30px;
+    left: 30%;
+}
+fieldset{
+    border: 1px solid white;
+    margin: 5%;
+    padding: 3%;
+    border-radius: 5px;
+}
+
+
+/* CSSS for navbar section */
+
+.logo{
+
+    width: 10%;
+    float: left;
+   
+}
+
+.nav{
+  background-image: url(../images/nav_background.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+}
+
+
+.menu{
+  padding: 1%;
+  width: 80%;
+  margin: 0 auto;
+  
+}
+.menu ul li {
+  display: inline;
+  padding: 2%;
+  border: #101720;
+
+  
+}
+.menu ul{
+  list-style-type: none;
+
+  
+}
+.btn-nav{
+    background-color: #101720;
+    padding: .5%;
+    color: white;
+    cursor: pointer;
+    border-radius: 50px;
+}
+.btn-nav:hover{
+   background-color: wheat;
+   color: #101720;
+   transition: .3s;
+ 
+   
+}
+
+/* CSS for Food SEarch Section */
+
+.searchbar {
+    width: 50%;
+    border-radius: 20px;
+    padding: 1%;
+    border-color: black;
+}
+
+.button{
+    border-radius: 20px;
+    padding: 1%;
+    cursor: pointer;
+    
+    
+}
+
+/* CSS for Categories */
+.categories{
+    padding: 2% 0;
+}
+
+.box-3{
+    width: 21%;
+    float: left;
+    margin: 2%;
+}
+
+.card{
+    width: 21%;
+    float: left;
+    margin: 2%;
+    
+   
+}
+.container:hover .card{
+    
+    opacity: 40%;
+    transform: scale(0.9,0.9);
+    transition: .6s;
+}
+
+.container .card:hover{
+    
+    opacity: 1;
+    transform: scale(1.2,1.2);
+    transition: .6s;
+}
+
+.container:hover .box-3{
+    
+    transform: scale(0.9,0.9);
+    transition: .6s;
+}
+
+.container .box-3:hover{
+    
+    transform: scale(1.1,1.1);
+    transition: .6s;
+}
+/* CSS for Food Menu */
+.food-menu{
+    background-color: #ececec;
+    padding: 4% 0;
+}
+.food-menu-box{
+    width: 27.3%;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.food-menu-img{
+    width: 20%;
+    float: left;
+}
+
+.food-menu-desc{
+    width: 70%;
+    float: left;
+    margin-left: 8%;
+}
+
+.food-price{
+    font-size: 1.2rem;
+    margin: 2% 0;
+}
+.food-detail{
+    font-size: 1rem;
+    color: #747d8c;
+}
+
+
+/* CSS for Social */
+.social ul{
+    list-style-type: none;
+}
+.social ul li{
+    display: inline;
+    padding: 1%;
+}
+
+/* for Order Section */
+.order{
+    width: 50%;
+    margin: 0 auto;
+}
+
+.input-responsive{
+    width: 96%;
+    padding: 1%;
+    margin-bottom: 3%;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+}
+.order-label{
+    margin-bottom: 1%; 
+    font-weight: bold;
+}
+
+/* css for status */
+.food-status-box{
+    width: 100%;
+    margin: 1%;
+    padding: 1%;
+    float: left;
+    background-color: white;
+    border-radius: 15px;
+}
+.img-status-responsive{
+    width: 40%;
+}
+
+.food-status-img{
+    width: 20%;
+    float: left;
+}
+
+.tbl-50{
+    width: 50%;
+  }
+  .tbl-e{
+    width: 150%;
+  margin: 1%;
+    margin-left: 5%;
+  height: 200;
+  float: left;
+  border-radius: 25px;
+  }
+
+.food-status-desc{
+    width: 70%;
+
+    margin-left: 2%;
+}
+/* profile */
+.m-right{
+    float:right;
+    width: 60px;
+}
+.e-right{
+    float:right;
+    width: 40%;
+    margin-right: -25%;
+}
+.ac-curve{
+    border-radius: 50%;
+    margin-left: -15px;
+}
+
+.img-ac-responsive{
+    margin-top: 5px;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    overflow: hidden;
+    
+    
+}
+.img-ac-responsive:hover{
+    transform: scale(1.2,1.2);
+    transition: .6s;
+}
+.ac{
+    text-decoration: none;
+    color: aliceblue;
+}
+.ac:hover{
+    color: red;
+}
+.body-user{
+    background-color: #101720;
+}
+.img-update-responsive{
+    margin-top: 5px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    overflow: hidden;
+
+    
+}
+
+
+
+/* popup */
+
+/* Style the popup box */
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    border-radius: 15px;
+   
+    transform: translate(-50%, -50%);
+    background-color: rgba(255,255,255,0.5);
+    backdrop-filter: blur(80px);
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 0px 90px .5px rgba(0, 0, 0, 0.794);
+    display: none; /* Hide the popup by default */
+    
+  }
+  
+  /* Style the popup content */
+  .popup-content {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Style the close button */
+  #close-popup {
+    background-color:rgb(47, 120, 229);
+    color: white;
+    padding: 2px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  
+  #close-popup:hover {
+    background-color: #c4c1c1;
+  }
+
+
+/* popup */
+
+/* Style the popup box */
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    border-radius: 15px;
+    z-index: 3;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255,255,255,0.5);
+    backdrop-filter: blur(80px);
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 0px 90px .5px rgba(0, 0, 0, 0.794);
+    display: none; /* Hide the popup by default */
+    
+  }
+  
+  /* Style the popup content */
+  .popup-content {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Style the close button */
+  #close-popup {
+    background-color:rgb(47, 120, 229);
+    color: white;
+    padding: 2px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  
+  #close-popup:hover {
+    background-color: #c4c1c1;
+  }
+
+  .black{
+    color: black;
+  }
+
+/* events */
+.body-e{
+    background-color:#101720;
+    padding: 3% 0;
+  }
+
+  .wrapper-e{
+
+    width: 80%;
+    margin: 0 auto;
+    padding: 1%;
+  }
+
+  .white{
+    color: white;
+  }
+
+  .cont-e{
+    width: 90%;
+    margin: 0 auto;
+    padding: 1%;
+  }
+  .food-menu-e{
+    background-color: #ececec;
+    padding: 4% 0;
+    border-radius: 35px;
+  }
+
+  .food-menu-box-e{
+    width: 27.3%;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+    background-color: white;
+    box-shadow: 6px 6px 36px 1px rgba(0, 0, 0, 0.794);
+    border-radius: 15px;
+  }
+  
+  .food-menu-img-e{
+    width: 20%;
+    float: left;
+  }
+  
+  .food-menu-desc-e{
+    width: 70%;
+    margin-top: 0%;
+    margin-left: 40%;
+  }
+  
+  .img-responsive-e{
+    width: 100%;
+    margin-top: -10%;
+  
+  }
+  .img-curve-e{
+    border-radius: 15px;
+  }
+
+  .btn-1-e{
+    background-color: rgb(226, 179, 58);
+    padding: 1%;
+    color: #101720;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+  }
+  .fd-1-e{
+    background-color: rgb(226, 179, 58);
+    padding: 1% 5%;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #101720;
+  }
+
+
+  .btn-e{
+    background-color: rgb(226, 179, 58);
+    padding: 1%;
+    color: #101720;
+    border-radius: 25px;
+    
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-e-d{
+    background-color: rgb(226, 179, 58);
+    padding: 1%;
+    color: #101720;
+    border-radius: 25px;
+    
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-e-d:hover{
+    background-color: rgb(234, 63, 63);
+  }
+  .btn-e:hover{
+    background-color: greenyellow;
+  }
+
+
+
+
+
+  /* Colors */
+  
+
+/* CSS for Mobile Size or Smaller Screen */
+
+/*@media only screen and (max-width:768px){
+    .logo{
+        width: 80%;
+        float: none;
+        margin: 1% auto;
+    }
+
+    .menu ul{
+        text-align: center;
+    }
+
+    .food-search input[type="search"]{
+        width: 90%;
+        padding: 2%;
+        margin-bottom: 3%;
+    }
+
+    .btn{
+        width: 91%;
+        padding: 2%;
+    }
+
+    .food-search{
+        padding: 10% 0;
+    }
+
+    .categories{
+        padding: 20% 0;
+    }
+    h2{
+        margin-bottom: 10%;
+    }
+    .box-3{
+        width: 100%;
+        margin: 4% auto;
+    }
+
+    .food-menu{
+        padding: 20% 0;
+    }
+
+    .food-menu-box{
+        width: 90%;
+        padding: 5%;
+        margin-bottom: 5%;
+    }
+    .social{
+        padding: 5% 0;
+    }
+    .order{
+        width: 100%;
+    }
+}*/

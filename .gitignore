@@ -1,0 +1,35 @@
+# Dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+storage/logs/
+
+# Cache / Temp
+cache/
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# PHPUnit
+.phpunit.result.cache
+
+# Composer
+composer.lock
+
+# Uploads (optional)
+uploads/
+public/uploads/
